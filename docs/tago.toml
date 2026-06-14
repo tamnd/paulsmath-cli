@@ -1,0 +1,10 @@
+title       = "paulsmath"
+baseURL     = "https://paulsmath-cli.tamnd.com/"
+description = "A command line for paulsmath."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/paulsmath-cli"
